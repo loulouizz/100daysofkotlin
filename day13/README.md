@@ -1,7 +1,7 @@
 #13/100
 
 Today I did some exercises about scope functions. Understood better but still want to practice more
-
+'
 Exercise 1 - Rewrite the .getPriceInEuros() function as a single-expression
 function that uses safe call operators ?. and the let scope function.:
 
